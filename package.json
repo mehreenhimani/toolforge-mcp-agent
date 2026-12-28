@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "description": "ToolForge MCP Agent — MCP-style tool-calling agent for e-commerce operations with human approval gate, role limits, injection guard and audit log. Local mock tools; no real money/email/CRM.",
+  "name": "toolforge-mcp-agent",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
