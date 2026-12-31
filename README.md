@@ -148,10 +148,10 @@ planner (mock or LLM) still cannot move money on its own.
 
 - **Mock mode (default): €0.** No API key, no external calls, runs locally.
 - **Claude planning (optional):** one Messages API call per run
-  (`ANTHROPIC_MODEL`, default `claude-sonnet-4-5`); cost depends on your
+  (`ANTHROPIC_MODEL`, default `claude-sonnet-5-6`); cost depends on your
   Anthropic pricing and prompt size — set a spend limit in your Anthropic
   console before enabling. Execution safeguards are identical either way.
-- **Hosting:** not deployed as part of this build. Any Node host works;
+- **Hosting:** live public beta at https://toolforge-mcp-agent.vercel.app (MCP-style local mock tools, human approval before refund). Any Node host also works;
   note the in-memory state limit below before deploying.
 
 ## Honest limits
